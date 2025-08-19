@@ -59,6 +59,8 @@
       <img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=Express&color=ffffff&style=for-the-badge&logo=Express" />
       <img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=Flask&color=3aa9c2&style=for-the-badge&logo=Flask" />
       <img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=Django&color=092e20&style=for-the-badge&logo=Django" />
+      <img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=dotnet&color=4c29cc&style=for-the-badge&logo=dotnet" />
+      <img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=CSharp&color=4c29cc&style=for-the-badge&logo=c#" />
     </td>
   </tr>
 </table>
