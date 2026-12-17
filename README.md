@@ -1,10 +1,44 @@
-<table>
-  <tr>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ggolympia&theme=city_lights" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<!-- Typing SVG Animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Full-Stack+Software+Engineer;AI+%7C+Web+%7C+Mobile+Development;Building+Products+That+Solve+Real+Problems;Engineer+%7C+Builder+%7C+Lifelong+Learner" alt="Typing SVG" />
+
+# 👋 George Garzon
+
+**Full-Stack Software Engineer | AI, SaaS & Mobile Development**
+
+<br/>
+
+<a href="https://garzn.com/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://megaship.app/"><img src="https://img.shields.io/badge/Megaship-2563EB?style=for-the-badge&logo=apple&logoColor=white" alt="Megaship" /></a>
+<a href="https://homeporttravel.com/"><img src="https://img.shields.io/badge/Homeport_Travel-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Homeport Travel" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=garzn&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+
+</div>
+
+## 🧑‍💻 About Me
+
+- 🎓 University of South Florida graduate with a Bachelor's in Marketing and a minor in Entrepreneurship.
+- 💻 Full-stack software engineer with experience building enterprise applications, scalable APIs, and production-grade systems.
+- 💊 Experienced in pharmaceutical technology, developing prescription workflows, healthcare integrations, and operational platforms for Olympia and Wesley Pharmaceuticals.
+- 🚢 Building **[Megaship](https://megaship.app/)**, a modern cruise companion designed to improve the cruising experience.
+- 🌎 Developing travel technology and automation solutions for **Homeport Travel**.
+- 📱 Building and maintaining independent mobile applications, including **Burn Camp** and **InstaDL**.
+- 🪶 Building **Aero**, an open-source project focused on modernizing Flutter styling and component development.
+- 🤖 Passionate about AI-powered applications, LLM integrations, developer tooling, and intelligent automation.
+- 🧠 Primarily working with **Next.js, React, TypeScript, PHP, Python, Flutter, and Docker**.
+- 🤝 Open to collaborating on open-source software, SaaS platforms, developer tools, and innovative web and mobile applications.
+
+<br/>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+</div>
 
 ---
 
