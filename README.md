@@ -13,7 +13,7 @@
 <a href="https://megaship.app/"><img src="https://img.shields.io/badge/Megaship-2563EB?style=for-the-badge&logo=apple&logoColor=white" alt="Megaship" /></a>
 <a href="https://homeporttravel.com/"><img src="https://img.shields.io/badge/Homeport_Travel-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Homeport Travel" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=garzn&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=george-garzon&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/>
 
